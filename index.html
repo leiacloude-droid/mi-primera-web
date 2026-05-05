@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">MiSitio<span>.</span></a>
+            <ul class="nav-menu">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <h1 class="hero-title">Hola, soy <span class="accent">Patricio</span></h1>
+            <p class="hero-subtitle">Desarrollador web apasionado por crear experiencias digitales modernas y funcionales.</p>
+            <a href="#contact" class="btn btn-primary">Contáctame</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <div class="image-placeholder">
+                    <span>Tu foto aquí</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">Sobre <span class="accent">mí</span></h2>
+                <p>Soy un desarrollador web entusiasta de la tecnología y el diseño. Me especializo en crear sitios web modernos, rápidos y accesibles, utilizando las mejores prácticas del desarrollo frontend.</p>
+                <p>Cuando no estoy programando, disfruto aprender nuevas tecnologías, leer sobre diseño UX/UI y colaborar en proyectos de código abierto.</p>
+                <ul class="skills">
+                    <li>HTML5 &amp; CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Diseño Responsive</li>
+                    <li>Git &amp; GitHub</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Conta<span class="accent">cto</span></h2>
+            <p class="section-subtitle">¿Tienes un proyecto en mente? Escríbeme.</p>
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                <p id="form-status" class="form-status" role="status"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Patricio. Hecho con HTML, CSS y JS puro.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
